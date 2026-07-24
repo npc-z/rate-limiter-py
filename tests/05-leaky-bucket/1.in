@@ -1,0 +1,10 @@
+NOW 0
+REQUEST alice
+REQUEST alice
+REQUEST alice
+REQUEST alice
+REQUEST alice
+REQUEST alice
+NOW 2
+STATUS alice
+REQUEST alice
